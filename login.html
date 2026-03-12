@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Tennis Club Login</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0df259",
+                        "background-light": "#f5f8f6",
+                        "background-dark": "#102216",
+                    },
+                    fontFamily: {
+                        "display": ["Lexend"]
+                    },
+                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Lexend', sans-serif;
+        }
+    </style>
+    <style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen flex flex-col">
+    <div
+        class="relative flex h-full min-h-screen w-full flex-col bg-background-light dark:bg-background-dark overflow-x-hidden font-display">
+        <!-- Header -->
+        <div class="flex items-center p-4 pb-2 justify-between">
+            <div
+                class="text-slate-900 dark:text-slate-100 flex size-12 shrink-0 items-center justify-center cursor-pointer">
+                <span class="material-symbols-outlined text-3xl">chevron_left</span>
+            </div>
+            <div class="flex-1 flex justify-center pr-12">
+                <!-- TODO: Update src to the actual logo image file path (ex: logo.png) -->
+                <img src="https://via.placeholder.com/200x60/102216/0df259?text=Queen+Bee+Logo" alt="Queen Bee"
+                    class="h-10 object-contain" />
+            </div>
+        </div>
+        <!-- Hero Section -->
+        <div class="@container">
+            <div class="@[480px]:px-4 @[480px]:py-3">
+                <div class="w-full bg-center bg-no-repeat bg-cover flex flex-col justify-end overflow-hidden @[480px]:rounded-xl min-h-72 relative"
+                    data-alt="Professional tennis court with bright yellow balls"
+                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCXAZNdKmw75jOBBBMjarNrRhyA7_XLOglS_yawAy2NLXZF1xpjgulAjUPRKw8htGqwecYvnmvrkfSTaJ10apbTOM7ZtNP4C5k4wlTYEcnH2uyANju0_AzsGeSY0pSyQnE1kfqYecXbbZn-D3fuPvstUf2Cwprp1CPlGqVRhhGxSIovh2v6c6YXz7IC2VVvPK-F2gDWINy7qvxno_UfopEUoW4cVqiUjPaDACIxvZK0YsX7YtAsYKqQzYIz7UM9dKPs2ojqZCKV490");'>
+                    <div class="absolute inset-0 bg-gradient-to-t from-background-dark/90 to-transparent"></div>
+                    <div class="relative z-10 px-6 pb-8">
+                        <span
+                            class="inline-block bg-primary text-background-dark text-[10px] font-bold uppercase tracking-widest px-2 py-1 rounded mb-2">Member
+                            Portal</span>
+                        <h1 class="text-white tracking-tight text-3xl font-bold leading-tight">Welcome Back</h1>
+                        <p class="text-slate-300 text-sm font-normal leading-normal mt-1">Ready to dominate the court
+                            today?</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Login Form -->
+        <div class="flex flex-col gap-6 px-6 py-8 flex-1">
+            <!-- Input Phone -->
+            <div class="flex flex-col gap-2">
+                <label class="text-slate-900 dark:text-slate-200 text-sm font-semibold leading-normal ml-1">Phone
+                    Number</label>
+                <div class="relative">
+                    <span
+                        class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-slate-400">call</span>
+                    <input
+                        class="form-input flex w-full rounded-xl border-none bg-slate-100 dark:bg-slate-800/50 focus:ring-2 focus:ring-primary h-14 pl-12 pr-4 text-slate-900 dark:text-slate-100 placeholder:text-slate-500"
+                        placeholder="+1 (555) 000-0000" type="tel" />
+                </div>
+            </div>
+            <!-- Input PIN -->
+            <div class="flex flex-col gap-2">
+                <div class="flex justify-between items-center ml-1">
+                    <label class="text-slate-900 dark:text-slate-200 text-sm font-semibold leading-normal">Access
+                        PIN</label>
+                    <a class="text-primary text-xs font-medium" href="#">Forgot PIN?</a>
+                </div>
+                <div class="relative">
+                    <span
+                        class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-slate-400">lock</span>
+                    <input
+                        class="form-input flex w-full tracking-[1em] font-bold rounded-xl border-none bg-slate-100 dark:bg-slate-800/50 focus:ring-2 focus:ring-primary h-14 pl-12 pr-4 text-slate-900 dark:text-slate-100 placeholder:text-slate-500 placeholder:tracking-normal"
+                        inputmode="numeric" maxlength="4" placeholder="••••" type="password" />
+                </div>
+                <p class="text-slate-500 text-[11px] mt-1 ml-1">Enter your 4-digit club access code.</p>
+            </div>
+            <!-- Action Buttons -->
+            <div class="flex flex-col gap-3 mt-4">
+                <button
+                    class="w-full bg-primary hover:bg-primary/90 text-background-dark font-bold py-4 rounded-xl transition-colors shadow-lg shadow-primary/20 flex items-center justify-center gap-2">
+                    <span>Log In</span>
+                    <span class="material-symbols-outlined text-lg">login</span>
+                </button>
+                <div class="flex items-center gap-4 py-2">
+                    <div class="h-px bg-slate-200 dark:bg-slate-800 flex-1"></div>
+                    <span class="text-slate-500 text-xs font-medium uppercase tracking-wider">or</span>
+                    <div class="h-px bg-slate-200 dark:bg-slate-800 flex-1"></div>
+                </div>
+                <button
+                    class="w-full bg-transparent border-2 border-slate-200 dark:border-slate-800 hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-900 dark:text-slate-100 font-bold py-4 rounded-xl transition-colors">
+                    Join the Club
+                </button>
+            </div>
+        </div>
+        <!-- Footer Decoration -->
+        <div class="px-6 pb-8 text-center">
+            <p class="text-slate-500 text-xs">
+                By logging in, you agree to our
+                <a class="text-primary underline" href="#">Terms of Play</a>
+            </p>
+        </div>
+    </div>
+</body>
+
+</html>
